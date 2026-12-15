@@ -233,8 +233,21 @@ def test_parse_padre_science_files(use_mission, filename, instrument, time, leve
 # fmt: off
 @pytest.mark.parametrize("use_mission", ["swxsoc_pipeline"], indirect=True)
 @pytest.mark.parametrize("filename,instrument,time,level,version,mode,descriptor", [
-    # Standard format CDF file with underscore in mission name
-    ("swxsoc_pipeline_reach_all_l1c_20251201T000000_v2.0.0.cdf", "reach", "2025-12-01T00:00:00.000", "l1c", "2.0.0", "all", None),
+    # UDL Sourced CDF file (L1C prelim)
+    ("reach_all_l1c_prelim_20260801T000000_v1.1.0.cdf", "reach", "2026-08-01T00:00:00.000", "l1c", "1.1.0", "all", "prelim"),
+    # "Legacy" Sourced CDF files (L1 and L2, 5s cadence, YYYYMMDD time)
+    ("reach_all_l1_5s_20260801_v1.0.0.cdf", "reach", "2026-08-01T00:00:00.000", "l1", "1.0.0", "all", "5s"),
+    ("reach_all_l2_5s_20260801_v1.0.0.cdf", "reach", "2026-08-01T00:00:00.000", "l2", "1.0.0", "all", "5s"),
+    # Both UDL Sourced CDF files (GeoMap and Regions Indices products)
+    ("reach_all_l1g_prelim_20260801_v1.0.0.cdf", "reach", "2026-08-01T00:00:00.000", "l1g", "1.0.0", "all", "prelim"),
+    ("reach_all_l1r_prelim_20260801_v1.0.0.cdf", "reach", "2026-08-01T00:00:00.000", "l1r", "1.0.0", "all", "prelim"),
+    ("reach_all_l2g_prelim_20260801_v1.0.0.cdf", "reach", "2026-08-01T00:00:00.000", "l2g", "1.0.0", "all", "prelim"),
+    ("reach_all_l2r_prelim_20260801_v1.0.0.cdf", "reach", "2026-08-01T00:00:00.000", "l2r", "1.0.0", "all", "prelim"),
+    # "Legacy" Sourced CDF files (GeoMap and Regions Indices products)
+    ("reach_all_l1g_1day_20260801_v1.0.0.cdf", "reach", "2026-08-01T00:00:00.000", "l1g", "1.0.0", "all", "1day"),
+    ("reach_all_l1r_1min_20260801_v1.0.0.cdf", "reach", "2026-08-01T00:00:00.000", "l1r", "1.0.0", "all", "1min"),
+    ("reach_all_l2g_1day_20260801_v1.0.0.cdf", "reach", "2026-08-01T00:00:00.000", "l2g", "1.0.0", "all", "1day"),
+    ("reach_all_l2r_1min_20260801_v1.0.0.cdf", "reach", "2026-08-01T00:00:00.000", "l2r", "1.0.0", "all", "1min"),
     # CSV file matching file_rules for REACH (l1c, "%Y%m%dT%H%M%S" format)
     ("REACH-ALL_20251205T060517_20251205T060517.csv", "reach", "2025-12-05T06:05:17.000", "raw", None, None, None),
     # JSON file matching file_rules for REACH (l1c, "%Y%m%dT%H%M%S" format)
