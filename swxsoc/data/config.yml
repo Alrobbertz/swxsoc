@@ -193,20 +193,33 @@ missions_data:
             extension: .csv
             time_format: "unix_ms"
 
-
   swxsoc_pipeline: # A special "mission" for SWxSOC affiliated instruments. 
-  # This is a collection of multuple instruments and missions grouped together for convenience.
     file_extension: cdf
     data_levels: # Detailed data level definitions for this mission (short_name is also used as the valid data level)
       - short_name: raw
         full_name: RAW
         description: RAW File
+      - short_name: l1
+        full_name: Level 1
+        description: Level 1 File
       - short_name: l1c
         full_name: Level 1C
         description: Level 1C File
+      - short_name: l1g
+        full_name: Level 1G
+        description: Level 1 GeoMap File
+      - short_name: l1r
+        full_name: Level 1R
+        description: Level 1 Regions Indices File
       - short_name: l2
         full_name: Level 2
         description: Level 2 File
+      - short_name: l2g
+        full_name: Level 2G
+        description: Level 2 GeoMap File
+      - short_name: l2r
+        full_name: Level 2R
+        description: Level 2 Regions Indices File
       - short_name: l3
         full_name: Level 3
         description: Level 3 File
