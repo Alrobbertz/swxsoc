@@ -324,8 +324,8 @@ missions_data:
         instrument_package: gdc_cape_eea
       - name: craft
         shortname: craft
-        fullname: gdc Spacecraft
-        targetname: gdc
+        fullname: GDC Spacecraft
+        targetname: GDC
         instrument_package: gdc_craft
       - name: mosaic
         shortname: mosaic
