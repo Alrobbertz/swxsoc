@@ -293,7 +293,7 @@ missions_data:
         targetname: IMPAX
         instrument_package: impax_craft
   
-  gdctb: # The GDC Trailblazer Mission
+  gdc: # The GDC Trailblazer Mission
     file_extension: cdf
     min_valid_time: 2026-01-01T00:00:00
     max_valid_time: now
@@ -321,32 +321,32 @@ missions_data:
         shortname: cape-eea
         fullname: Comprehensive Auroral Precipitation Experiment - Electron Electrostatic Analyzer 
         targetname: CAPE-EEA
-        instrument_package: gdctb_cape_eea
+        instrument_package: gdc_cape_eea
       - name: craft
         shortname: craft
-        fullname: GDCTB Spacecraft
-        targetname: GDCTB
-        instrument_package: gdctb_craft
+        fullname: gdc Spacecraft
+        targetname: gdc
+        instrument_package: gdc_craft
       - name: mosaic
         shortname: mosaic
         fullname: Modular Spectrometer for Atmosphere and Ionosphere Characterization
         targetname: MOSAIC
-        instrument_package: gdctb_mosaic
+        instrument_package: gdc_mosaic
       - name: nemisis
         shortname: nemisis
         fullname: Noise Eliminating Magnetometer Instrument in a Small Integrated System
         targetname: NEMISIS
-        instrument_package: gdctb_nemisis
+        instrument_package: gdc_nemisis
       - name: spp
         shortname: spp
         fullname: Spacecraft Potential Probe
         targetname: SPP
-        instrument_package: gdctb_spp
+        instrument_package: gdc_spp
       - name: tps
         shortname: tps
         fullname: Thermal Plasma Sensor
         targetname: TPS
-        instrument_package: gdctb_tps
+        instrument_package: gdc_tps
 
 
 logger:

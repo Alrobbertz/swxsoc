@@ -522,12 +522,12 @@ def test_get_instrument_package_impax(use_mission):
         get_instrument_package("unknown")
 
 
-@pytest.mark.parametrize("use_mission", ["gdctb"], indirect=True)
-def test_get_instrument_package_gdctb(use_mission):
-    # Mission: gdctb
-    assert get_instrument_package("cape-eea") == "gdctb_cape_eea"
-    assert get_instrument_package("CAPE-EEA") == "gdctb_cape_eea"
-    assert get_instrument_package("craft") == "gdctb_craft"
-    assert get_instrument_package("CRAFT") == "gdctb_craft"
+@pytest.mark.parametrize("use_mission", ["gdc"], indirect=True)
+def test_get_instrument_package_gdc(use_mission):
+    # Mission: gdc
+    assert get_instrument_package("cape-eea") == "gdc_cape_eea"
+    assert get_instrument_package("CAPE-EEA") == "gdc_cape_eea"
+    assert get_instrument_package("craft") == "gdc_craft"
+    assert get_instrument_package("CRAFT") == "gdc_craft"
     with pytest.raises(ValueError):
         get_instrument_package("unknown")
